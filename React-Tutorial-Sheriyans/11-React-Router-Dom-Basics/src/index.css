@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-zinc-900 text-white;
+}
+
+h1 {
+  /* position: absolute;
+  transform: translate(-50%, -50%); */
+  color: green;
+}
